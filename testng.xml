@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests" thread-count="3">
+	<test name="ChromeTest">
+		<parameter name="broswerName" value="Chrome" />
+		<classes>
+			<class name="com.learn.playwright.CrossBrowserTesting" />
+		</classes>
+	</test>
+
+	<test name="FirefoxTest">
+		<parameter name="broswerName" value="Firefox" />
+		<classes>
+			<class name="com.learn.playwright.CrossBrowserTesting" />
+		</classes>
+	</test>
+
+	<test name="SafariTest">
+		<parameter name="broswerName" value="Safari" />
+		<classes>
+			<class name="com.learn.playwright.CrossBrowserTesting" />
+		</classes>
+	</test>
+</suite>
